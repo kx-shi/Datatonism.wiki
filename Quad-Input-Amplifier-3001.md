@@ -8,6 +8,6 @@ The `Limiter` limits the signal with a minimum amount of distortion.
 
 The module contains a four channel adc~ input built in, so you can just connect the output to whichever module you'd like.
 
-**Works with the input from an audio interface, hasn't been tested with internal laptop mic**
+*! Works with the input from an audio interface, hasn't been tested with internal laptop mic*
 
 *Update page with further information*

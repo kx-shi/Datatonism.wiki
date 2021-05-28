@@ -6,7 +6,7 @@ You can also pan between A and B with the knob marked `A<-->B`, and pan between 
 
 Below this is the `E` knob which is for the "echo send", which can be used to send an appropriate amount from each channel to a central echo or reverberation unit. This is sent to the XEA and XEB outlets, and can be turned on/off with the `XEA_OFF` and `XEB_OFF` which controls the XEA and XEB outlets respectively.
 
-The three-way radio buttons controls what to output on the outlets marked ch1, ch2, ch3, and ch4. From top to bottom:
-PRE - signal before the fader
-OFF - nothing at all
-POST - signal after the fader
+The three-way radio buttons controls what to output on the outlets marked ch1, ch2, ch3, and ch4. From top to bottom:\
+PRE - signal before the fader\
+OFF - nothing at all\
+POST - signal after the fader\

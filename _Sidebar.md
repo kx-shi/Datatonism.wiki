@@ -7,7 +7,7 @@
 
 ***
 ### Manipulating Modules
-[Stereo Octave Filter 3101]()\
+[Stereo Octave Filter 3101](https://github.com/kx-shi/Datatonism/wiki/Stereo-Octave-Filter-3101)\
 [Stereo Electronic Echo 3102]()\
 [Quad Universal Filter 3103]()\
 [Quad Envelope Shaper 3104]()\

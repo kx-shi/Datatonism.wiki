@@ -1,4 +1,6 @@
-The Quad Universal Filter contains four filter lines for each channel. There are 6 filter modes (knobs marked by M) to choose from: `Osc`, `Off`, `Notch`, `Low-pass`, `Band-pass`, and `High-pass`. The `Osc` mode stands for 'Oscillator' mode and is essentially a high-Q bandpass filter where signal is being fed back and looped through the filter.
+With the Quad Universal Filter, you can filter incoming signals.
+
+It contains four filter lines for each channel. There are 6 filter modes (knobs marked by M) to choose from: `Osc`, `Off`, `Notch`, `Low-pass`, `Band-pass`, and `High-pass`. The `Osc` mode stands for 'Oscillator' mode and is essentially a high-Q bandpass filter where signal is being fed back and looped through the filter.
 
 The `Q-knobs` control the Q-values. For the band-pass filter it ranges from 0.7 – 10, and for the notch and low-pass filters it ranges from 1.2 – 4.
 

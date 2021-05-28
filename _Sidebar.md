@@ -1,2 +1,19 @@
-test\
-test
+### Source Modules
+[Quad Input Amplifier 3001]()\
+[Quad Sound Generator 3002]()\
+[Noise Generator 3004 ]()
+
+***
+### Manipulating Modules
+[Stereo Octave Filter 3101]()\
+[Stereo Electronic Echo 3102]()\
+[Quad Universal Filter 3103]()\
+[Quad Envelope Shaper 3104]()\
+[Ringmodulator 3105 ]()
+
+***
+### Editing Modules
+[Master Mixer 3201]()\
+[Sub Mixer 3202]()\
+[Dual Panorama Unit 3203]()\
+[Universal Mixer 3205]()

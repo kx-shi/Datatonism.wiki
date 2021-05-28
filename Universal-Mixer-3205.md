@@ -9,4 +9,4 @@ Below this is the `E` knob which is for the "echo send", which can be used to se
 The three-way radio buttons controls what to output on the outlets marked ch1, ch2, ch3, and ch4. From top to bottom:\
 PRE - signal before the fader\
 OFF - nothing at all\
-POST - signal after the fader\
+POST - signal after the fader

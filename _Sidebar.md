@@ -15,7 +15,7 @@
 
 ***
 ### Editing Modules
-[Master Mixer 3201]()\
-[Sub Mixer 3202]()\
-[Dual Panorama Unit 3203]()\
-[Universal Mixer 3205]()
+[Master Mixer 3201](https://github.com/kx-shi/Datatonism/wiki/Master-Mixer-3201)\
+[Sub Mixer 3202](https://github.com/kx-shi/Datatonism/wiki/Sub-Mixer-3202)\
+[Dual Panorama Unit 3203](https://github.com/kx-shi/Datatonism/wiki/Dual-Panorama-Unit-3203)\
+[Universal Mixer 3205](https://github.com/kx-shi/Datatonism/wiki/Universal-Mixer-3205)

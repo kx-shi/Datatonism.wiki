@@ -3,7 +3,7 @@
 ### Source Modules
 [Quad Input Amplifier 3001](https://github.com/kx-shi/Datatonism/wiki/Quad-Input-Amplifier-3001)\
 [Quad Sound Generator 3002](https://github.com/kx-shi/Datatonism/wiki/Quad-Sound-Generator-3002)\
-[Noise Generator 3004 ]()
+[Noise Generator 3004 ](https://github.com/kx-shi/Datatonism/wiki/Noise-Generator-3004)
 
 ***
 ### Manipulating Modules

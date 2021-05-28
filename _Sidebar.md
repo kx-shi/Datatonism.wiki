@@ -11,7 +11,7 @@
 [Stereo Electronic Echo 3102](https://github.com/kx-shi/Datatonism/wiki/Stereo-Electronic-Echo-3102)\
 [Quad Universal Filter 3103](https://github.com/kx-shi/Datatonism/wiki/Quad-Universal-Filter-3103)\
 [Quad Envelope Shaper 3104](https://github.com/kx-shi/Datatonism/wiki/Quad-Envelope-Shaper-3104)\
-[Ringmodulator 3105 ]()
+[Ringmodulator 3105 ](https://github.com/kx-shi/Datatonism/wiki/Ringmodulator-3105)
 
 ***
 ### Editing Modules

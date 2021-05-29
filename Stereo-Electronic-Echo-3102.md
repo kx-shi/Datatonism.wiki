@@ -5,6 +5,6 @@ The Stereo Electronic Echo has five adjustable parameters – Feedback, A-B Blen
 `Delay Time` - controls the amount of delay in ms
 `Dry/Wet` controls the amount of processing applied to the signal. Turning the knob all the way to the left leaves only the dry (unprocessed) signal, while turning the knob all the way to the right will provide a wet (processed) signal.
 
-`Flanger Mode` simply toggles between a Flanger effect.
+`Flanger Mode` simply toggles between a Flanger effect. There is an extra input at the top middle of the electronic echo labelled `Oscillator Input`. This is for extra flanger modulation.
 
 *Update page with further information*
